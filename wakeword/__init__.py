@@ -1,0 +1,1 @@
+from .openWakeWord import WakeWordDetector

@@ -1,0 +1,13 @@
+[Unit]
+Description=Voice Assistant Service
+After=network.target sound.target
+
+[Service]
+Type=simple
+User=pi
+ExecStart=/home/pi/voicebot/start.sh
+Restart=always
+RestartSec=10
+
+[Install]
+WantedBy=multi-user.target
